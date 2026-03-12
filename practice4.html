@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        .aa{
+            background-color: red;
+        }
+        .aa:hover{
+            background-color: green;
+        }
+
+        .div1{
+            width: 200px;
+            height: 200px;
+            background-color: aquamarine;
+            transition-timing-function: linear;
+            transition: 4s;
+        }
+        .div1:hover{
+            width: 400px;
+            transform: rotate(180deg);
+            
+        }
+
+        .div2{
+            width: 200px;
+            height: 200px;
+            background-color: aquamarine;
+            transition-timing-function: ease;
+            transition: 4s;
+        }
+
+        .div2:hover{
+            width: 400px;
+            transform: scale(110%);
+        }
+
+        .div3{
+            width: 200px;
+            height: 200px;
+            background-color: aquamarine;
+            transition-timing-function: ease-in;
+            transition: 4s;
+        }
+        .div3:hover{
+            width: 400px;
+            transform: skew(20deg);
+        }
+
+        .div4{
+            width: 200px;
+            height: 200px;
+            background-color: aquamarine;
+            transition-timing-function: ease-out;
+            transition: 4s;
+        }
+        .div4:hover{
+            width: 400px;
+        }
+
+        .div5{
+            width: 200px;
+            height: 200px;
+            background-color: aquamarine;
+            transition-timing-function: ease-in-out;
+            transition: 4s;
+        }
+
+        .div5:hover{
+            width: 400px;
+        }
+
+
+    </style>
+</head>
+<body>
+    <h1 class="aa">Hello h1</h1>
+
+    <div class="div1"></div>
+    <br>
+    <div class="div2"></div>
+    <br>
+    <div class="div3"></div>
+    <br>
+    <div class="div4"></div>
+    <br>
+    <div class="div5"></div>
+</body>
+</html>
